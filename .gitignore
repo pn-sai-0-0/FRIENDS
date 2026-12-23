@@ -1,0 +1,37 @@
+# Runtime deliverables
+/FRIENDS.exe
+/Beach.dat
+/*.zip
+/dist/
+/release/
+# Personal save and temporary state
+*.sav
+*.tmp
+# Compilers and scratch output
+*.o
+*.obj
+*.exe
+*.out
+*.log
+*.ppm
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/src/framecheck
+/src/quick
+/src/guidetest
+/src/journey_test
+/src/seating_test
+/src/crowdtest
+/src/southtest
+/src/shim
+/src/aliases.txt
+/src/imports.def
+/src/shims.h
+/src/signs.png
+/src/cumulus.bin
+# The checked-in header and input textures remain tracked.

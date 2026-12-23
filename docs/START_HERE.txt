@@ -1,0 +1,75 @@
+FRIENDS  /  SUNDAY AT EIGHT
+A short single-player story for 64-bit Windows
+21 December 2026
+
+PLAY
+
+1. Use Extract All. Pick a fresh, writable folder on your PC.
+2. Open the FRIENDS folder and double-click FRIENDS.exe. Keep Beach.dat
+   beside it. No installation, game editor, browser or login is needed.
+3. Press Enter to start or resume. At the television press E, then walk
+   forward to the table. Look at the board and press E when prompted.
+   Pay the entry fee with E. Press Space once for each roll, letting
+   the pieces settle in between. The prompts change as the story moves.
+
+Your keyboard and mouse control the game. Use an OpenGL 3.3 capable
+desktop graphics driver. F11 switches between borderless and windowed.
+F8 switches between native resolution and four-sample supersampling.
+Try native resolution if movement feels slow. L toggles sound during play.
+Dialogue has subtitles. Speech uses a Windows system voice where available.
+
+FIND YOUR WAY
+
+W A S D    Walk. Use the mouse or arrows to look around.
+Shift      Run while you have energy and water.
+Space      Jump or climb when facing a low ledge.
+E          Interact, read the next line or confirm the onscreen action.
+F4         Toggle automatic dialogue in conversations after the opening.
+K          Skip the opening or the current conversation. Choices still wait.
+F2         Read your journal and check progress. Press again to return.
+M          See the route. Mint shows the path and gold marks the stop.
+           On Beach Road use arrows to choose a shop or parked vehicle,
+           then Enter to pin it. M then Backspace restores the story route.
+           In interiors and during Meera's job the route follows the task.
+P          Read the group phone, saved clues, receipts and shift record.
+H          Toggle tips. F6 restores the HUD if the prompts disappear.
+U          Step clear if you are wedged against an obstacle on foot.
+Esc        Close the current panel or pause. Press X in pause to exit.
+
+SAVING
+
+The game writes Eight.sav next to the executable at milestones, during
+play and on exit. A conversation may resume at the start of an interaction.
+Use a writable folder. To keep an old save, back it up before starting
+a new story. N in the pause menu starts over. When there is a story in
+progress, press N again to confirm or Esc to cancel. One save per folder.
+
+EXPLORING
+
+V changes between first and third person. Q swaps shoulders. Mouse wheel
+zooms. B changes the movement style. R cycles weather, C toggles the coat
+and T advances the clock on the street. F7 opens the portrait view outside.
+Z toggles sunglasses. Use F7 again to leave the portrait view.
+Press 1, 2 or 3 when available to control Rohit, Amal or Gopal.
+
+F enters the nearest parked vehicle. Try the auto near the clinic, the
+hatchback by Cycle Works or the blue roadster south of the market.
+W accelerates, S reverses, A and D steer, Space brakes, Y cycles wipers.
+F9 changes the outside tracking camera. Stop fully before pressing F
+to get out. The driving route follows the roadway. Finish on foot.
+Watch for moving cars and people. The route does not predict traffic.
+
+Open the board with O on foot. Tab switches between the table and the
+property list. Space rolls. Y buys, N passes and E ends a turn. O closes
+the board. The match lasts 36 turns. Play money is separate from wages.
+
+For Meera's optional photo assignment, press P, J and then E on Beach
+Road before the deck rescue or after the ending. Drive the blue roadster,
+stop at the indicated pickup and press E. At the south lookout stop,
+press E, exit with F and press E to use the camera. Move between Meera and
+the road. Aim toward the sea from two to four metres away. E takes the
+portrait. P then J shows your print. To cancel an active job, first stop
+the vehicle, then press P, J and G.
+
+If you get stuck on a chapter, see STORY_HELP.txt. It contains spoilers.
+The src folder is optional development material. It is not needed to play.
